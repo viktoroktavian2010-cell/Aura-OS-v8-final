@@ -1,0 +1,23 @@
+export const ru = {
+  appName: 'Aura OS',
+  emptyTitle: 'Нет записей',
+  emptyDescription: 'Здесь появятся ваши данные после первого действия.',
+  localMode: 'Локальный режим',
+  retry: 'Повторить',
+  onboardingTitle: 'Первое знакомство',
+  onboardingGreeting: 'Здравствуйте. Я Aura. Помогу вам заботиться о здоровье, финансах и целях — в удобном для вас ритме. Как к вам обращаться?',
+  onboardingNameLabel: 'Как к вам обращаться?',
+  onboardingNameSave: 'Сохранить имя',
+  onboardingSpeakName: 'Назвать голосом',
+  voiceUnavailable: 'Распознавание речи недоступно. Введите имя или команду текстом.',
+  audioFallback: 'Если MP3 из манифеста недоступен, реплика остаётся текстом; синтез речи браузера отключён.',
+  profileVoiceTitle: 'Профиль и голос Aura',
+  userNameLabel: 'Ваше имя',
+  greetingAudioLabel: 'Аудиофайл приветствия',
+  voiceLocaleLabel: 'Язык реплик Aura',
+  voiceLocaleHelp: 'Выбранный язык используется для приветствия и встроенных голосовых реплик. Команды распознаются на русском; интерфейс приложения пока русскоязычный.',
+  voicePreview: 'Проверить голос Aura',
+  voicePreviewDone: 'Воспроизводится MP3-реплика из манифеста.',
+  voicePreviewSpeech: 'Воспроизводится голосом браузера.',
+  voicePreviewTextOnly: 'Звук недоступен: проверьте, что голос включён и сохранён в настройках.'
+} as const;
